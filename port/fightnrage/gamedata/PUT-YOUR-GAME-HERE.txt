@@ -1,0 +1,5 @@
+Copy everything from your Fight'N Rage game folder (Steam, Windows version) into this folder:
+FIGHT_N_RAGE.exe, OpenTK.dll, SDL2-CS.dll, the data folder and the rest, as they are.
+On Windows: Steam > Library > Fight'N Rage > Manage > Browse local files.
+On Linux / Steam Deck / Mac: see "Getting the game files" in the README (Steam console: download_depot 674520 674521).
+The first start of the port then sets the game up (about 15 minutes, once).

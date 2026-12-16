@@ -1,0 +1,4 @@
+install/aot/opt, install/aot/llc: LLVM tools from Mono's LLVM (https://github.com/dotnet/llvm-project, the "mono"
+branches), built for 64-bit ARM Linux, the same tools PortMaster's Mono 6.12 uses for --aot=llvm.
+LLVM is released under the Apache License v2.0 with LLVM Exceptions (https://llvm.org/LICENSE.txt); older parts under
+the University of Illinois/NCSA Open Source License. Source: https://github.com/dotnet/llvm-project

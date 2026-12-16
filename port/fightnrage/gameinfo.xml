@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<gameList>
+  <game>
+    <path>./Fight'N Rage.sh</path>
+    <name>Fight'N Rage</name>
+    <desc>Fight'N Rage, the beat 'em up by SebaGamesDev: the game's own .NET code on PortMaster's Mono, in a 4:3 picture that fills the screen, with the handheld's buttons, Unlock Everything and Reset Progress in Settings. Needs your own copy of the game (Steam, Windows version) in fightnrage/gamedata/: the first start sets it up.</desc>
+    <image>./images/Fight'N Rage.png</image>
+    <developer>SebaGamesDev</developer>
+    <publisher>SebaGamesDev</publisher>
+    <genre>Action, Beat 'em up</genre>
+    <players>1-3</players>
+  </game>
+</gameList>
